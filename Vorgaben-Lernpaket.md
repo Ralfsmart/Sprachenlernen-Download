@@ -5,7 +5,7 @@ Du erstellst ein Lernpaket für eine Android-App. Halte dich genau an diese Vorg
 ## 0. Auftrag (vom Nutzer auszufüllen)
 
 - Stufe / Paketname: **Stufe 3**
-- Niveau: **B1**
+- Niveau: **B1/B2** (Stufe 1: A1/A2, Stufe 2: A2/B1, Stufe 3: B1/B2)
 - Fremdsprache: **Spanisch** (Sprachcode `es`), Muttersprache: **Deutsch** (`de`)
 - Themen der Kapitel: **(hier eintragen, z. B. 5 Themen)**
 - Figuren und Rahmen: **(hier eintragen oder eine bisherige Geschichte anhängen)**
