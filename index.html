@@ -25,6 +25,12 @@ a.btn{display:inline-block;background:var(--accent);color:#fff;padding:12px 20px
 a.btn:hover,a.btn:focus{background:var(--accent2)}
 section.dl a{color:var(--accent)}a.btn{color:#fff!important}
 .werbung{margin-top:14px;padding:12px 16px;background:var(--card);border:1px solid var(--line);border-radius:12px}.werbung p{margin:.4rem 0}
+section.ablauf{margin-top:32px}
+section.ablauf ol{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+@media (max-width:760px){section.ablauf ol{grid-template-columns:1fr}}
+section.ablauf li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+section.ablauf li b{display:block;color:var(--accent);margin-bottom:4px}
+section.ablauf li span{color:var(--text)}
 .unten{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:28px;align-items:start;margin-top:32px}
 @media (max-width:860px){.unten{grid-template-columns:1fr}}
 .unten section.dl{margin-top:0}
@@ -70,6 +76,15 @@ footer{text-align:center;color:var(--muted);padding:20px 16px 32px;font-size:.95
 </ul>
 </div>
 </div>
+
+<section class="ablauf" id="ablauf">
+<h2>So lernst du mit der App</h2>
+<ol>
+<li><b>1. Geschichte lesen und hören</b><span>Text und Vorlesen, das gesprochene Wort ist hervorgehoben. Die deutsche Übersetzung gibt es absatzweise.</span></li>
+<li><b>2. Vokabeln lernen</b><span>Karteikasten mit fälligen Karten, freies Üben und Prüfung zu jedem Kapitel.</span></li>
+<li><b>3. Sprechen und verstehen</b><span>Mit einer KI über die Geschichte reden und die eigene Aussprache prüfen.</span></li>
+</ol>
+</section>
 
 <div class="unten">
 <section class="dl" id="download">
