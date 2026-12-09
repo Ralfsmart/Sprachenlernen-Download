@@ -1,28 +1,76 @@
 <!DOCTYPE html>
-<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Sprachenlernen – Download</title>
+<html lang="de"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sprachenlernen – Sprachen lernen mit Geschichten</title>
+<meta name="description" content="Android-App zum Sprachenlernen mit Geschichten: Vorlesen, Übersetzung, Lernkarten, Aussprache prüfen. Spanisch und Englisch für Deutschsprachige. Kostenlos, ohne Konto, ohne Werbung.">
+<link rel="icon" type="image/png" href="favicon.png">
 <style>
-body{font-family:system-ui,sans-serif;max-width:640px;margin:0 auto;padding:16px;line-height:1.5;color:#222}
-h1{font-size:1.5rem}h2{font-size:1.15rem;margin-top:1.6rem}
-a.btn{display:inline-block;background:#1a6fc4;color:#fff;padding:10px 16px;border-radius:8px;text-decoration:none;margin:4px 0}
-ul{list-style:none;padding:0}li{padding:8px 0;border-bottom:1px solid #ddd}
-small{color:#666}
+:root{--bg:#f4efe4;--card:#fffaf0;--text:#262b38;--muted:#5d6477;--head:#4b5266;--headtext:#fff;--accent:#2a6fc9;--accent2:#1f5aa8;--line:#d9d0bc}
+@media (prefers-color-scheme:dark){:root{--bg:#262a36;--card:#323848;--text:#ece6d6;--muted:#aeb4c4;--head:#1f232d;--accent:#4a97ee;--accent2:#6fb0f5;--line:#4b5266}}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.55;background:var(--bg);color:var(--text)}
+header{background:var(--head);color:var(--headtext);text-align:center;padding:28px 16px 24px}
+header img{width:112px;height:112px;border-radius:24px;box-shadow:0 6px 20px rgba(0,0,0,.35)}
+header h1{margin:14px 0 4px;font-size:2.2rem}
+header p{margin:0;font-size:1.15rem;color:#e8dcc4}
+main{max-width:1040px;margin:0 auto;padding:24px 16px}
+.hero{display:grid;grid-template-columns:1.2fr 1fr;gap:28px;align-items:start}
+@media (max-width:760px){.hero{grid-template-columns:1fr}}
+video{width:100%;aspect-ratio:16/9;background:#2b2f3b;border-radius:12px;display:block;box-shadow:0 4px 16px rgba(0,0,0,.25)}
+h2{font-size:1.3rem;margin:0 0 .5rem;color:var(--accent)}
+.text p{margin:.4rem 0}
+.text ul{margin:.4rem 0;padding-left:1.2rem}.text li{margin:.3rem 0}
+section.dl{margin-top:32px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 20px}
+a.btn{display:inline-block;background:var(--accent);color:#fff;padding:12px 20px;border-radius:10px;text-decoration:none;font-weight:600;margin:4px 0}
+a.btn:hover,a.btn:focus{background:var(--accent2)}
+section.dl a{color:var(--accent)}a.btn{color:#fff!important}
+h3{margin:1.2rem 0 .2rem;font-size:1.05rem}
+ul.pk{list-style:none;padding:0;margin:0}ul.pk li{padding:8px 0;border-bottom:1px solid var(--line)}
+small{color:var(--muted)}
+footer{text-align:center;color:var(--muted);padding:20px 16px 32px;font-size:.95rem}
 </style></head><body>
+<header>
+<img src="logo.jpg" alt="Logo: Sprechblasen mit Globus" width="112" height="112">
 <h1>Sprachenlernen</h1>
-<p>Android-App zum Sprachenlernen mit Geschichten, Vokabeln und Fragen.</p>
-<h2>1. App</h2>
+<p>Sprachen lernen mit Geschichten</p>
+</header>
+<main>
+<div class="hero">
+<div><video controls playsinline preload="metadata" poster="poster.jpg" src="video.mp4"></video></div>
+<div class="text">
+<h2>Das kann die App</h2>
+<p>Hören, lesen, darüber reden, üben und die Aussprache prüfen: Du lernst Spanisch oder Englisch (für Deutschsprachige) anhand von Geschichten.</p>
+<ul>
+<li><b>Vorlesen:</b> Das gesprochene Wort ist farbig hervorgehoben. Tempo von 0,6- bis 1,4-fach, dazu eine Schleife.</li>
+<li><b>Übersetzung:</b> deutsche Fassung, Absatz für Absatz.</li>
+<li><b>Darüber reden:</b> Am Kapitelende gibst du die Geschichte an eine KI weiter und unterhältst dich darüber.</li>
+<li><b>Lernkarten:</b> Karteikasten mit fälligen Karten, Frei üben und Prüfung.</li>
+<li><b>Aussprache:</b> Nachsprechen, die Spracherkennung zeigt, was verstanden wurde.</li>
+<li><b>Pakete:</b> ZIP-Dateien mit Geschichten, Übersetzung, Vokabeln und Fragen.</li>
+<li><b>Verwalten und Sichern:</b> Karten und Bücher verwalten, Gesamtsicherung in eine Datei.</li>
+</ul>
+<p>Karten, Bücher und Lernstand bleiben auf deinem Handy. Kein Konto, keine Werbung.</p>
+</div>
+</div>
+
+<section class="dl" id="download">
+<h2>Download</h2>
+<h3>1. App</h3>
 <div id="app">Lade …</div>
 <small>Beim Installieren erlaubt Android ggf. „Installation aus dieser Quelle“. Updates funktionieren über dieselbe Datei.</small>
-<h2>2. Lernpakete</h2>
-<p><small>ZIP-Datei herunterladen und in der App unter Import wählen. Der Dateiname wird zum Gruppennamen.</small></p>
+<h3>2. Lernpakete</h3>
+<small>ZIP-Datei herunterladen und in der App unter Einstellungen, Paket installieren wählen. Der Dateiname wird zum Gruppennamen.</small>
 <div id="pakete"></div>
+</section>
+</main>
+<footer>Von Ralf Schultheiss</footer>
 <script>
 fetch('catalog.json').then(r=>r.json()).then(c=>{
   document.getElementById('app').innerHTML='<a class="btn" href="'+c.app.url+'">APK herunterladen (Version '+c.app.version+')</a>';
   const box=document.getElementById('pakete');
   c.sprachen.forEach(s=>{
     const h=document.createElement('h3');h.textContent=s.name;box.appendChild(h);
-    const ul=document.createElement('ul');
+    const ul=document.createElement('ul');ul.className='pk';
     s.pakete.forEach(p=>{
       const li=document.createElement('li'),a=document.createElement('a');
       a.href='pakete/'+encodeURIComponent(p.datei);a.download=p.datei;a.textContent=p.name;
