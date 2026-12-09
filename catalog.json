@@ -1,0 +1,18 @@
+{
+  "app": { "version": "2.7", "datei": "Sprachenlernen.apk", "url": "https://github.com/Ralfsmart/Sprachenlernen-Download/releases/latest/download/Sprachenlernen.apk" },
+  "sprachen": [
+    { "code": "es", "name": "Spanisch (für Deutschsprachige)", "pakete": [
+      { "name": "Stufe 1 (A1)", "datei": "Stufe 1.zip" },
+      { "name": "Stufe 1 Extra", "datei": "Stufe 1 Extra.zip" },
+      { "name": "Stufe 2 (A2)", "datei": "Stufe 2.zip" },
+      { "name": "Stufe 2 Extra", "datei": "Stufe 2 Extra.zip" },
+      { "name": "Stufe 3 (B1)", "datei": "Stufe 3.zip" }
+    ]},
+    { "code": "en", "name": "Englisch (für Deutschsprachige)", "pakete": [
+      { "name": "Englisch 1", "datei": "Englisch 1.zip" },
+      { "name": "Englisch 2", "datei": "Englisch 2.zip" },
+      { "name": "Englisch 2 Extra", "datei": "Englisch 2 Extra.zip" },
+      { "name": "Englisch 3", "datei": "Englisch 3.zip" }
+    ]}
+  ]
+}
