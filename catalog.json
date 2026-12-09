@@ -1,8 +1,9 @@
 {
   "app": {
-    "version": "2.7",
+    "version": "2.8",
     "datei": "Sprachenlernen.apk",
-    "url": "https://github.com/Ralfsmart/Sprachenlernen-Download/releases/latest/download/Sprachenlernen.apk"
+    "url": "https://github.com/Ralfsmart/Sprachenlernen-Download/releases/latest/download/Sprachenlernen.apk",
+    "aenderungen": "Neu: Nach Update suchen in den Einstellungen (nur auf Knopfdruck)."
   },
   "sprachen": [
     {
