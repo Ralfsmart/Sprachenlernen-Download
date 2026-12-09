@@ -4,6 +4,15 @@
 <title>Sprachenlernen – Sprachen lernen mit Geschichten</title>
 <meta name="description" content="Android-App zum Sprachenlernen mit Geschichten: Vorlesen, Übersetzung, Lernkarten, Aussprache prüfen. Spanisch und Englisch für Deutschsprachige. Kostenlos, ohne Abo, ohne Konto, ohne Werbung.">
 <link rel="icon" type="image/png" href="favicon.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="de_DE">
+<meta property="og:title" content="Sprachenlernen – Sprachen lernen mit Geschichten">
+<meta property="og:description" content="Android-App: Geschichten hören und lesen, Vokabeln üben, Aussprache prüfen. Spanisch und Englisch für Deutschsprachige. Kein Abo, kein Konto, keine Werbung.">
+<meta property="og:url" content="https://ralfsmart.github.io/Sprachenlernen-Download/">
+<meta property="og:image" content="https://ralfsmart.github.io/Sprachenlernen-Download/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <style>
 :root{--bg:#f4efe4;--card:#fffaf0;--text:#262b38;--muted:#5d6477;--head:#4b5266;--headtext:#fff;--accent:#2a6fc9;--accent2:#1f5aa8;--line:#d9d0bc}
 @media (prefers-color-scheme:dark){:root{--bg:#262a36;--card:#323848;--text:#ece6d6;--muted:#aeb4c4;--head:#1f232d;--accent:#4a97ee;--accent2:#6fb0f5;--line:#4b5266}}
@@ -60,6 +69,14 @@ details.sprache>summary:hover,details.sprache>summary:focus-visible{background:r
 details.sprache[open]>summary{border-bottom:1px solid var(--line);border-radius:10px 10px 0 0}
 details.sprache h4{margin:.8rem 14px .1rem;font-size:.85rem;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}
 details.sprache ul.pk{margin:0 14px 10px}
+details.anleitung{margin:.7rem 0;border:1px solid var(--line);border-radius:10px;background:var(--bg)}
+details.anleitung>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:10px;padding:10px 14px;font-weight:600;color:var(--accent);border-radius:10px}
+details.anleitung>summary::-webkit-details-marker{display:none}
+details.anleitung>summary::before{content:"▸";display:inline-block;font-size:1.1rem;transition:transform .15s}
+details.anleitung[open]>summary::before{transform:rotate(90deg)}
+details.anleitung[open]>summary{border-bottom:1px solid var(--line);border-radius:10px 10px 0 0}
+details.anleitung ol{margin:.6rem 14px;padding-left:1.2rem}details.anleitung li{margin:.35rem 0}
+details.anleitung small{display:block;margin:0 14px 10px}
 h3{margin:1.2rem 0 .2rem;font-size:1.05rem}
 ul.pk{list-style:none;padding:0;margin:0}ul.pk li{padding:8px 0;border-bottom:1px solid var(--line)}
 small{color:var(--muted)}
@@ -109,6 +126,16 @@ footer{text-align:center;color:var(--muted);padding:20px 16px 32px;font-size:.95
 <h3>1. App</h3>
 <div id="app">Lade …</div>
 <small>Beim Installieren erlaubt Android ggf. „Installation aus dieser Quelle“. Updates funktionieren über dieselbe Datei.</small>
+<details class="anleitung"><summary>So installierst du die App</summary>
+<ol>
+<li>Tippe auf „APK herunterladen". Die Datei landet im Ordner „Downloads" deines Handys.</li>
+<li>Öffne die Datei, zum Beispiel über die Benachrichtigung nach dem Download oder die Dateien-App.</li>
+<li>Android fragt eventuell, ob dein Browser Apps installieren darf. Erlaube es für diese eine Installation. Es kann auch eine Warnung erscheinen, weil die App nicht aus dem Play Store kommt.</li>
+<li>Tippe auf „Installieren" und danach auf „Öffnen".</li>
+<li>Lade ein Lernpaket (ZIP) herunter. In der App wählst du Einstellungen, dann „Paket installieren" und die ZIP-Datei.</li>
+</ol>
+<small>Die Menüs und Texte hängen von deinem Handy und der Android-Version ab. Ein Update installierst du mit derselben Datei, deine Daten bleiben erhalten.</small>
+</details>
 <h3>2. Lernpakete</h3>
 <small>ZIP-Datei herunterladen und in der App unter Einstellungen, Paket installieren wählen. Der Dateiname wird zum Gruppennamen. Tippe auf eine Sprache, um ihre Pakete aufzuklappen.</small>
 <div id="pakete"></div>
