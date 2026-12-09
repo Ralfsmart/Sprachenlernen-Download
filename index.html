@@ -174,7 +174,7 @@ footer{text-align:center;color:var(--muted);padding:20px 16px 32px;font-size:.95
 </main>
 <footer>Von Ralf Schultheiss &middot; <a href="impressum.html">Impressum</a> &middot; <a href="datenschutz.html">Datenschutz</a></footer>
 <script>
-fetch('catalog.json').then(r=>r.json()).then(c=>{
+fetch('catalog.json',{cache:'no-cache'}).then(r=>r.json()).then(c=>{
   document.getElementById('app').innerHTML='<a class="btn" href="'+c.app.url+'">APK herunterladen (Version '+c.app.version+')</a>';
   const box=document.getElementById('pakete');
   const gruppe=p=>/Grammatik/.test(p.datei)?'Grammatik':/Extra/.test(p.datei)?'Extra':'Stufen';
