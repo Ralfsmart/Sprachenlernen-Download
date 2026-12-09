@@ -11,7 +11,7 @@
       "name": "Spanisch (für Deutschsprachige)",
       "pakete": [
         {
-          "name": "Spanisch 1",
+          "name": "Spanisch 1 (A1/A2)",
           "datei": "Spanisch 1.zip"
         },
         {
@@ -19,7 +19,7 @@
           "datei": "Spanisch 1 Extra.zip"
         },
         {
-          "name": "Spanisch 2",
+          "name": "Spanisch 2 (A2/B1)",
           "datei": "Spanisch 2.zip"
         },
         {
@@ -27,7 +27,7 @@
           "datei": "Spanisch 2 Extra.zip"
         },
         {
-          "name": "Spanisch 3",
+          "name": "Spanisch 3 (B1/B2)",
           "datei": "Spanisch 3.zip"
         },
         {
@@ -49,11 +49,11 @@
       "name": "Englisch (für Deutschsprachige)",
       "pakete": [
         {
-          "name": "Englisch 1",
+          "name": "Englisch 1 (A1/A2)",
           "datei": "Englisch 1.zip"
         },
         {
-          "name": "Englisch 2",
+          "name": "Englisch 2 (A2/B1)",
           "datei": "Englisch 2.zip"
         },
         {
@@ -61,7 +61,7 @@
           "datei": "Englisch 2 Extra.zip"
         },
         {
-          "name": "Englisch 3",
+          "name": "Englisch 3 (B1/B2)",
           "datei": "Englisch 3.zip"
         },
         {
