@@ -50,6 +50,16 @@ section.hilfe{background:var(--card);border:1px solid var(--line);border-radius:
 #hinhalt p{margin:.45rem 0}
 #hinhalt img{display:block;max-width:260px;width:100%;height:auto;margin:.6rem auto;border-radius:10px;border:1px solid var(--line)}
 section.feedback{margin-top:32px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 20px}section.feedback p{margin:.4rem 0}section.feedback .schritte{margin:.4rem 0;padding-left:1.3rem}section.feedback .schritte li{margin:.25rem 0}section.feedback a.btn{color:#fff}
+details.sprache{margin:.7rem 0;border:1px solid var(--line);border-radius:10px;background:var(--bg)}
+details.sprache>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:10px;padding:12px 14px;font-weight:600;color:var(--accent);border-radius:10px}
+details.sprache>summary::-webkit-details-marker{display:none}
+details.sprache>summary::before{content:"B8";display:inline-block;font-size:1.1rem;transition:transform .15s}
+details.sprache[open]>summary::before{transform:rotate(90deg)}
+details.sprache>summary small{margin-left:auto;font-weight:400}
+details.sprache>summary:hover,details.sprache>summary:focus-visible{background:rgba(127,127,127,.12)}
+details.sprache[open]>summary{border-bottom:1px solid var(--line);border-radius:10px 10px 0 0}
+details.sprache h4{margin:.8rem 14px .1rem;font-size:.85rem;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}
+details.sprache ul.pk{margin:0 14px 10px}
 h3{margin:1.2rem 0 .2rem;font-size:1.05rem}
 ul.pk{list-style:none;padding:0;margin:0}ul.pk li{padding:8px 0;border-bottom:1px solid var(--line)}
 small{color:var(--muted)}
@@ -100,7 +110,7 @@ footer{text-align:center;color:var(--muted);padding:20px 16px 32px;font-size:.95
 <div id="app">Lade …</div>
 <small>Beim Installieren erlaubt Android ggf. „Installation aus dieser Quelle“. Updates funktionieren über dieselbe Datei.</small>
 <h3>2. Lernpakete</h3>
-<small>ZIP-Datei herunterladen und in der App unter Einstellungen, Paket installieren wählen. Der Dateiname wird zum Gruppennamen.</small>
+<small>ZIP-Datei herunterladen und in der App unter Einstellungen, Paket installieren wählen. Der Dateiname wird zum Gruppennamen. Tippe auf eine Sprache, um ihre Pakete aufzuklappen.</small>
 <div id="pakete"></div>
 </section>
 
@@ -131,15 +141,26 @@ footer{text-align:center;color:var(--muted);padding:20px 16px 32px;font-size:.95
 fetch('catalog.json').then(r=>r.json()).then(c=>{
   document.getElementById('app').innerHTML='<a class="btn" href="'+c.app.url+'">APK herunterladen (Version '+c.app.version+')</a>';
   const box=document.getElementById('pakete');
+  const gruppe=p=>/Grammatik/.test(p.datei)?'Grammatik':/Extra/.test(p.datei)?'Extra':'Stufen';
   c.sprachen.forEach(s=>{
-    const h=document.createElement('h3');h.textContent=s.name;box.appendChild(h);
-    const ul=document.createElement('ul');ul.className='pk';
-    s.pakete.forEach(p=>{
-      const li=document.createElement('li'),a=document.createElement('a');
-      a.href='pakete/'+encodeURIComponent(p.datei);a.download=p.datei;a.textContent=p.name;
-      li.appendChild(a);ul.appendChild(li);
+    const det=document.createElement('details');det.className='sprache';det.open=window.innerWidth>860;
+    const sum=document.createElement('summary');
+    const t=document.createElement('span');t.textContent=s.name;
+    const n=document.createElement('small');n.textContent=s.pakete.length+' Pakete';
+    sum.append(t,n);det.appendChild(sum);
+    ['Stufen','Extra','Grammatik'].forEach(g=>{
+      const liste=s.pakete.filter(p=>gruppe(p)===g);
+      if(!liste.length)return;
+      const h=document.createElement('h4');h.textContent=g;det.appendChild(h);
+      const ul=document.createElement('ul');ul.className='pk';
+      liste.forEach(p=>{
+        const li=document.createElement('li'),a=document.createElement('a');
+        a.href='pakete/'+encodeURIComponent(p.datei);a.download=p.datei;a.textContent=p.name;
+        li.appendChild(a);ul.appendChild(li);
+      });
+      det.appendChild(ul);
     });
-    box.appendChild(ul);
+    box.appendChild(det);
   });
 }).catch(e=>{document.getElementById('app').textContent='Fehler beim Laden: '+e});
 
