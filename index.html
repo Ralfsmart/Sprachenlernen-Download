@@ -69,6 +69,7 @@ details.sprache>summary small{margin-left:auto;font-weight:400;white-space:nowra
 details.sprache>summary:hover,details.sprache>summary:focus-visible{background:rgba(127,127,127,.12)}
 details.sprache[open]>summary{border-bottom:1px solid var(--line);border-radius:10px 10px 0 0}
 details.sprache h4{margin:.8rem 14px .1rem;font-size:.85rem;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}
+details.sprache small.inh{display:block;color:var(--muted);font-size:.82rem;line-height:1.35;margin:.1rem 0 .1rem}
 details.sprache ul.pk{margin:0 14px 10px}
 details.anleitung{margin:.7rem 0;border:1px solid var(--line);border-radius:10px;background:var(--bg)}
 details.anleitung>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:10px;padding:10px 14px;font-weight:600;color:var(--accent);border-radius:10px}
@@ -191,7 +192,9 @@ fetch('catalog.json').then(r=>r.json()).then(c=>{
       liste.forEach(p=>{
         const li=document.createElement('li'),a=document.createElement('a');
         a.href='pakete/'+encodeURIComponent(p.datei);a.download=p.datei;a.textContent=p.name;
-        li.appendChild(a);ul.appendChild(li);
+        li.appendChild(a);
+        if(p.inhalt){const i=document.createElement('small');i.className='inh';i.textContent=p.inhalt;li.appendChild(i);}
+        ul.appendChild(li);
       });
       det.appendChild(ul);
     });

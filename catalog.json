@@ -12,43 +12,53 @@
       "pakete": [
         {
           "name": "Spanisch 1 (A1/A2)",
-          "datei": "Spanisch 1.zip"
+          "datei": "Spanisch 1.zip",
+          "inhalt": "5 Kapitel: Morgenroutine · Markt und Bioladen · Bahn und Bus · Hausversammlung · Missverständnis mit der Bio-Kiste"
         },
         {
           "name": "Spanisch 1 Extra",
-          "datei": "Spanisch 1 Extra.zip"
+          "datei": "Spanisch 1 Extra.zip",
+          "inhalt": "6 Kapitel: Kita-Tag · Abendessen mit geheimer Zutat · Gartencafé mit Marta · Katzensitten bei Teresa · Sonntag am Bodensee · Erkältung und Verwechslung in der Apotheke"
         },
         {
           "name": "Spanisch 2 (A2/B1)",
-          "datei": "Spanisch 2.zip"
+          "datei": "Spanisch 2.zip",
+          "inhalt": "5 Kapitel: Ungeplanter Umweg · Bio-Garten für die Kita · Familie und Freundschaft · Gesundheit im Winter · Pläne fürs Frühjahr"
         },
         {
           "name": "Spanisch 2 Extra",
-          "datei": "Spanisch 2 Extra.zip"
+          "datei": "Spanisch 2 Extra.zip",
+          "inhalt": "3 Kapitel: Wo ist Pelusa? · Ein Geschenk für Marta · Frieden in der Waschküche"
         },
         {
           "name": "Spanisch 3 (B1/B2)",
-          "datei": "Spanisch 3.zip"
+          "datei": "Spanisch 3.zip",
+          "inhalt": "5 Kapitel: Alltagsdialoge · Ironie und Humor · Kulturelle Kontexte · Bedingungssätze (Wenn-Sätze) · Spontan sprechen"
         },
         {
           "name": "Spanisch 4 (C1)",
-          "datei": "Spanisch 4.zip"
+          "datei": "Spanisch 4.zip",
+          "inhalt": "5 Kapitel: Redewendungen und Lokalpresse · Debatte im Rathaussaal · Einladung mit Kleingedrucktem · Hinter den Kulissen einer Tagung · Fest unter Lampions"
         },
         {
           "name": "Spanisch Grammatik 1",
-          "datei": "Spanisch Grammatik 1.zip"
+          "datei": "Spanisch Grammatik 1.zip",
+          "inhalt": "5 Kapitel: Grammatik: ser/estar und hay · Gegenwart · reflexive Verben · gustar und ähnliche Verben · Perfekt und Indefinido"
         },
         {
           "name": "Spanisch Grammatik 2",
-          "datei": "Spanisch Grammatik 2.zip"
+          "datei": "Spanisch Grammatik 2.zip",
+          "inhalt": "5 Kapitel: Grammatik: Indefinido oder Imperfecto · Objektpronomen · por und para · Futur und Konditional · Imperativ"
         },
         {
           "name": "Spanisch Grammatik 3",
-          "datei": "Spanisch Grammatik 3.zip"
+          "datei": "Spanisch Grammatik 3.zip",
+          "inhalt": "5 Kapitel: Grammatik: Subjuntivo (Gegenwart) · si-Sätze · indirekte Rede · Passiv und se · Relativsätze"
         },
         {
           "name": "Spanisch Grammatik 4 (C1)",
-          "datei": "Spanisch Grammatik 4.zip"
+          "datei": "Spanisch Grammatik 4.zip",
+          "inhalt": "5 Kapitel: Grammatik: Konditional und Subjuntivo · zusammengesetzter Infinitiv, Konzessivsätze · indirekte Rede · Finalsätze, gehobene Relativsätze · Perífrasis"
         }
       ]
     },
@@ -58,39 +68,48 @@
       "pakete": [
         {
           "name": "Englisch 1 (A1/A2)",
-          "datei": "Englisch 1.zip"
+          "datei": "Englisch 1.zip",
+          "inhalt": "5 Kapitel: Morgenroutine · Markt und Bioladen · Bahn und Bus · Hausversammlung · Missverständnis mit der Bio-Kiste"
         },
         {
           "name": "Englisch 2 (A2/B1)",
-          "datei": "Englisch 2.zip"
+          "datei": "Englisch 2.zip",
+          "inhalt": "5 Kapitel: Ungeplanter Umweg · Bio-Garten für die Kita · Familie und Freundschaft · Gesundheit im Winter · Pläne fürs Frühjahr"
         },
         {
           "name": "Englisch 2 Extra",
-          "datei": "Englisch 2 Extra.zip"
+          "datei": "Englisch 2 Extra.zip",
+          "inhalt": "3 Kapitel: Wo ist Pelusa? · Ein Geschenk für Marta · Frieden in der Waschküche"
         },
         {
           "name": "Englisch 3 (B1/B2)",
-          "datei": "Englisch 3.zip"
+          "datei": "Englisch 3.zip",
+          "inhalt": "5 Kapitel: Alltagsdialoge · Ironie und Humor · Kulturelle Kontexte · Bedingungssätze (Wenn-Sätze) · Spontan sprechen"
         },
         {
           "name": "Englisch 4 (C1)",
-          "datei": "Englisch 4.zip"
+          "datei": "Englisch 4.zip",
+          "inhalt": "5 Kapitel: Streit ums Bootshaus (Redewendungen, Faktencheck) · Podiumsdiskussion im Rathaus · Ein Angebot mit Haken · Hinter den Kulissen des Regionalforums · Treffen unter Lampions"
         },
         {
           "name": "Englisch Grammatik 1",
-          "datei": "Englisch Grammatik 1.zip"
+          "datei": "Englisch Grammatik 1.zip",
+          "inhalt": "5 Kapitel: Grammatik: Present Simple/Continuous · Past Simple/Continuous · Present Perfect oder Past Simple · Modalverben, Höflichkeit · Zukunft und Conditionals"
         },
         {
           "name": "Englisch Grammatik 2",
-          "datei": "Englisch Grammatik 2.zip"
+          "datei": "Englisch Grammatik 2.zip",
+          "inhalt": "5 Kapitel: Grammatik: indirekte Rede · Relativsätze · Gerundium oder Infinitiv · Present Perfect Continuous, Past Perfect · Vergleiche, Artikel, Präpositionen"
         },
         {
           "name": "Englisch Grammatik 3",
-          "datei": "Englisch Grammatik 3.zip"
+          "datei": "Englisch Grammatik 3.zip",
+          "inhalt": "5 Kapitel: Grammatik: Passiv, Deduktion · Subjunctive, Wünsche · Partizipialsätze, Kausativ · Negative Inversion · Future Perfect, Konzessivsätze"
         },
         {
           "name": "Englisch Grammatik 4 (C1)",
-          "datei": "Englisch Grammatik 4.zip"
+          "datei": "Englisch Grammatik 4.zip",
+          "inhalt": "5 Kapitel: Grammatik: Inverted Conditionals, Subjunctive · Participles, Hypothesen · Reporting, Evidence · Participle Clauses, Purpose · Emphasis"
         }
       ]
     }
