@@ -30,6 +30,7 @@ header p{margin:0;font-size:1.15rem;color:#e8dcc4}
 main{max-width:1040px;margin:0 auto;padding:24px 16px}
 .hero{display:grid;grid-template-columns:1.2fr 1fr;gap:28px;align-items:start}
 @media (max-width:760px){.hero{grid-template-columns:1fr}}
+.galerie{display:grid;grid-template-columns:repeat(4,minmax(0,110px));gap:10px;margin-top:14px}.galerie figure{margin:0}.galerie img{display:block;width:100%;height:auto;border-radius:10px;border:1px solid var(--line);background:var(--card)}.galerie figcaption{font-size:.78rem;color:var(--muted);margin-top:4px;line-height:1.25}@media (max-width:760px){.galerie{grid-template-columns:repeat(2,minmax(0,110px));justify-content:center}}
 video{width:100%;aspect-ratio:16/9;background:#2b2f3b;border-radius:12px;display:block;box-shadow:0 4px 16px rgba(0,0,0,.25)}
 h2{font-size:1.3rem;margin:0 0 .5rem;color:var(--accent)}
 .text p{margin:.4rem 0}
@@ -91,7 +92,7 @@ footer{text-align:center;color:var(--muted);padding:20px 16px 32px;font-size:.95
 </header>
 <main>
 <div class="hero">
-<div><video controls playsinline preload="metadata" poster="poster.jpg" src="video.mp4"></video>
+<div><video controls playsinline preload="metadata" poster="poster.jpg" src="video.mp4"><track kind="captions" src="video.vtt" srclang="de" label="Untertitel" default></video>
 <div class="werbung">
 <p><b>Kein Abo, kein Konto, keine Werbung.</b> Karten, Bücher und Lernstand bleiben auf deinem Handy.</p>
 <p>Die App ist eine sinnvolle Ergänzung zu großen Lernangeboten wie Babbel oder Duolingo. Sie funktioniert aber auch ganz unabhängig davon: für alle, die in Ruhe eine Sprache lernen möchten, anhand einer durchgehenden Geschichte und zusammenhängender Themen.</p>
@@ -109,6 +110,12 @@ footer{text-align:center;color:var(--muted);padding:20px 16px 32px;font-size:.95
 <li><b>Eigene Sprachen und Themen:</b> Du kannst eigene Pakete laden, für jede Sprache, die dein Handy vorlesen kann, und für jedes Thema. Sind sie nach den <a href="Vorgaben-Lernpaket.md" download>Vorgaben</a> gepackt, steht die volle Funktionalität zur Verfügung: Vorlesen, Übersetzung, Lernkarten, Aussprache und Prüfung. Gib einer KI die <a href="Vorgaben-Lernpaket.md" download>Vorgaben</a> als Arbeitsanweisung (Prompt), trage zuerst Stufe, Sprache, Themen und Figuren im Abschnitt 0 ein und prüfe das Ergebnis, bevor du es installierst.</li>
 <li><b>Verwalten und Sichern:</b> Karten und Bücher verwalten, Gesamtsicherung in eine Datei.</li>
 </ul>
+<div class="galerie">
+<figure><img src="bilder_app/vorlesen.jpg" loading="lazy" alt="Vorlesen mit hervorgehobenem Absatz in der App" width="480" height="960"><figcaption>Vorlesen mit Absatz-Markierung</figcaption></figure>
+<figure><img src="bilder_app/buch.jpg" loading="lazy" alt="Kapitelliste eines Buches in der App" width="480" height="960"><figcaption>Geschichte lesen</figcaption></figure>
+<figure><img src="bilder_app/lernen.jpg" loading="lazy" alt="Verständnisfrage mit drei Antworten in der App" width="480" height="960"><figcaption>Fragen üben</figcaption></figure>
+<figure><img src="bilder_app/aussprache.jpg" loading="lazy" alt="Vokabelkarte mit Nachsprechen und Antwort sagen in der App" width="480" height="960"><figcaption>Aussprache prüfen</figcaption></figure>
+</div>
 </div>
 </div>
 
