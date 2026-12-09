@@ -29,6 +29,18 @@
         {
           "name": "Spanisch 3",
           "datei": "Spanisch 3.zip"
+        },
+        {
+          "name": "Spanisch Grammatik 1",
+          "datei": "Spanisch Grammatik 1.zip"
+        },
+        {
+          "name": "Spanisch Grammatik 2",
+          "datei": "Spanisch Grammatik 2.zip"
+        },
+        {
+          "name": "Spanisch Grammatik 3",
+          "datei": "Spanisch Grammatik 3.zip"
         }
       ]
     },
@@ -51,6 +63,18 @@
         {
           "name": "Englisch 3",
           "datei": "Englisch 3.zip"
+        },
+        {
+          "name": "Englisch Grammatik 1",
+          "datei": "Englisch Grammatik 1.zip"
+        },
+        {
+          "name": "Englisch Grammatik 2",
+          "datei": "Englisch Grammatik 2.zip"
+        },
+        {
+          "name": "Englisch Grammatik 3",
+          "datei": "Englisch Grammatik 3.zip"
         }
       ]
     }
