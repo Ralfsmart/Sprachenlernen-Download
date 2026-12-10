@@ -35,7 +35,7 @@ Für Stufe N mit 5 Kapiteln sind es diese 13 Dateien (alle direkt in der ZIP, `N
 - Jedes Kapitel beginnt mit **einer** Überschrift mit genau einem `#`, z. B. `# Capítulo 1: …`. Keine weiteren Überschriften, kein Gesamttitel davor.
 - Absätze sind durch **eine Leerzeile** getrennt. Ein Absatz steht in **einer** Zeile.
 - Wörtliche Rede steht im selben Absatz, nicht in eigenen Zeilen.
-- Keine Aufzählungen, keine Zeilen, die mit `-`, `*` oder `1)` beginnen, keine Trennlinien `---`, keine Fettschrift.
+- Geschichten ohne Aufzählungen. Für Anleitungen gehen nummerierte Absätze (`1. `) und Aufzählungspunkte (`- `, ab App 3.0), je ein eigener Absatz. Keine Trennlinien `---`, keine Fettschrift.
 - Je Kapitel 5–7 Absätze mit je 2–5 Sätzen, dem Niveau angepasst.
 
 ### Übersetzung (`…_deutsch.md`)
