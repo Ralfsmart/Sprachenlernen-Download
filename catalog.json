@@ -1,9 +1,9 @@
 {
   "app": {
-    "version": "3.0",
+    "version": "3.1",
     "datei": "Sprachenlernen.apk",
     "url": "https://github.com/Ralfsmart/Sprachenlernen-Download/releases/latest/download/Sprachenlernen.apk",
-    "aenderungen": "Neu: Bücher lassen sich gruppieren. Text und Übersetzung kann man tauschen. Aufzählungspunkte werden angezeigt. Pakete einmal neu installieren, dann sind ihre Bücher gruppiert."
+    "aenderungen": "Neu: Weiterlernen auf der Startseite. Antippen einer Sammlung startet sofort das Üben. Hören und Sprechen sehen verschieden aus. Einstellungen zum Aufklappen."
   },
   "sprachen": [
     {
