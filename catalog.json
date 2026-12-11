@@ -1,9 +1,9 @@
 {
   "app": {
-    "version": "3.1",
+    "version": "3.2",
     "datei": "Sprachenlernen.apk",
     "url": "https://github.com/Ralfsmart/Sprachenlernen-Download/releases/latest/download/Sprachenlernen.apk",
-    "aenderungen": "Neu: Weiterlernen auf der Startseite. Antippen einer Sammlung startet sofort das Üben. Hören und Sprechen sehen verschieden aus. Einstellungen zum Aufklappen."
+    "aenderungen": "Neu: Weiterlernen auf der Startseite, Sammlung antippen startet sofort, Einstellungen über das Zahnrad oben rechts, Nachsprechen als Mikro neben dem Text, Darüber reden auch oben im Kapitel."
   },
   "sprachen": [
     {
