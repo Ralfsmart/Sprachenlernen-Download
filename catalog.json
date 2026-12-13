@@ -1,9 +1,9 @@
 {
   "app": {
-    "version": "3.4",
+    "version": "3.5",
     "datei": "Sprachenlernen.apk",
     "url": "https://github.com/Ralfsmart/Sprachenlernen-Download/releases/latest/download/Sprachenlernen.apk",
-    "aenderungen": "Die Hilfe erklärt jetzt, dass die Wortmarkierung bei Online-Stimmen dem Vorlesen vorauseilen kann. Mit einer lokalen Stimme passt beides zusammen."
+    "aenderungen": "„Darüber reden“: Die KI ist jetzt geduldiger. Sie lässt dir Zeit zum Überlegen und verbessert nur Fehler, die das Verstehen stören."
   },
   "sprachen": [
     {
