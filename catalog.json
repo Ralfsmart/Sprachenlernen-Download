@@ -1,9 +1,9 @@
 {
   "app": {
-    "version": "3.7",
+    "version": "3.8",
     "datei": "Sprachenlernen.apk",
     "url": "https://github.com/Ralfsmart/Sprachenlernen-Download/releases/latest/download/Sprachenlernen.apk",
-    "aenderungen": "Vorlesen: neue Tastenanordnung. Absatz-Tasten oben, Karten und Darüber reden neben der Start-Taste. Die Hilfe ist angepasst."
+    "aenderungen": "Vorlesen: „dorthin“ und „ab hier“ stehen neben der Start-Taste, Karten und Darüber reden in der untersten Reihe. Die Hilfe ist angepasst."
   },
   "sprachen": [
     {
