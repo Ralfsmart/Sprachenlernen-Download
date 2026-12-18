@@ -1,9 +1,9 @@
 {
   "app": {
-    "version": "3.5",
+    "version": "3.6",
     "datei": "Sprachenlernen.apk",
     "url": "https://github.com/Ralfsmart/Sprachenlernen-Download/releases/latest/download/Sprachenlernen.apk",
-    "aenderungen": "„Darüber reden“: Die KI ist jetzt geduldiger. Sie lässt dir Zeit zum Überlegen und verbessert nur Fehler, die das Verstehen stören."
+    "aenderungen": "Vorlesen: Beim Tippen auf „Übersetzung“ pausiert das Vorlesen und läuft nach „Schließen“ von selbst weiter."
   },
   "sprachen": [
     {
