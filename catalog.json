@@ -1,9 +1,9 @@
 {
   "app": {
-    "version": "3.6",
+    "version": "3.7",
     "datei": "Sprachenlernen.apk",
     "url": "https://github.com/Ralfsmart/Sprachenlernen-Download/releases/latest/download/Sprachenlernen.apk",
-    "aenderungen": "Vorlesen: Beim Tippen auf „Übersetzung“ pausiert das Vorlesen und läuft nach „Schließen“ von selbst weiter."
+    "aenderungen": "Vorlesen: neue Tastenanordnung. Absatz-Tasten oben, Karten und Darüber reden neben der Start-Taste. Die Hilfe ist angepasst."
   },
   "sprachen": [
     {
